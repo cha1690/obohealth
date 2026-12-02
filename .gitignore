@@ -6,3 +6,7 @@ images/**/Gemini_Generated_Image_*.png
 images/happy_ppl/girl_at_top.png
 images/happy_ppl/ChatGPT Image*.png
 images/pune_clinic/dr-yogini-lohokare.jpg
+
+# Reel maker: its own private repo (github.com/cha1690/obohealth-reels), checked out here
+reels/
+.claude/skills/make-reel
