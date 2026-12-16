@@ -1224,3 +1224,12 @@ section[id] { scroll-margin-top: 80px; }
 .google-stars { color: #f5b301; letter-spacing: 2px; }
 .google-review blockquote { margin: 10px 0 14px; }
 .google-review figcaption { display: flex; flex-direction: column; font-size: 0.85rem; color: var(--muted); }
+
+.clinic-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; max-width: 960px; margin: 24px auto 0; }
+.clinic-grid figure { margin: 0; }
+.clinic-grid img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 14px; }
+.clinic-grid figcaption { margin-top: 6px; font-size: 0.85rem; color: var(--muted); text-align: center; }
+@media (max-width: 600px) {
+  .clinic-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .clinic-grid figure { flex: 0 0 80%; scroll-snap-align: center; }
+}
