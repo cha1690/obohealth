@@ -298,4 +298,18 @@
       revealObserver.observe(grid);
     });
   }
+
+  var menuLinks = document.querySelectorAll('.quick-menu a[href^="#"]');
+  if (menuLinks.length) {
+    var markSection = function () {
+      var current = null;
+      menuLinks.forEach(function (a) {
+        var section = document.querySelector(a.getAttribute('href'));
+        if (section && section.getBoundingClientRect().top <= 200) current = a;
+      });
+      menuLinks.forEach(function (a) { a.classList.toggle('active', a === current); });
+    };
+    window.addEventListener('scroll', markSection, { passive: true });
+    markSection();
+  }
 })();
