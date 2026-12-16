@@ -1171,3 +1171,9 @@ a { color: var(--sky-dark); }
 }
 .compare-card .check-list { margin: 14px 0 0; }
 .compare-card .check-list li { padding: 8px 0; font-size: 0.9rem; border-bottom: none; }
+
+.service-body h2 { font-size: 1.3rem; margin: 28px 0 8px; }
+.service-body ul { padding-left: 20px; list-style: disc; }
+.service-body li { margin-bottom: 6px; }
+.service-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+.page-hero .service-ctas { justify-content: center; }
