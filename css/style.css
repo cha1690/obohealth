@@ -1206,3 +1206,9 @@ a { color: var(--sky-dark); }
 .quick-menu a { flex-shrink: 0; padding: 5px 12px; border: 1px solid var(--border); border-radius: 999px; background: var(--card); font-size: 0.82rem; font-weight: 600; color: var(--navy); white-space: nowrap; text-decoration: none; }
 .quick-menu a:hover { background: var(--navy-tint); }
 section[id] { scroll-margin-top: 116px; }
+
+.google-review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; max-width: 960px; margin: 24px auto 16px; }
+.google-review { margin: 0; padding: 20px; background: var(--card); border: 1px solid var(--border); border-radius: 14px; }
+.google-stars { color: #f5b301; letter-spacing: 2px; }
+.google-review blockquote { margin: 10px 0 14px; }
+.google-review figcaption { display: flex; flex-direction: column; font-size: 0.85rem; color: var(--muted); }
