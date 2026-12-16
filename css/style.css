@@ -1233,3 +1233,5 @@ section[id] { scroll-margin-top: 80px; }
   .clinic-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; }
   .clinic-grid figure { flex: 0 0 80%; scroll-snap-align: center; }
 }
+
+.free-offer { display: inline-block; margin: 0 0 14px; padding: 8px 14px; border-radius: 12px; background: #fff3c4; color: #1d2b36; font-size: 0.95rem; line-height: 1.4; }
