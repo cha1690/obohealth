@@ -11,6 +11,52 @@
     });
   }
 
+  var menuToggle = document.querySelector('.menu-toggle');
+  if (menuToggle) {
+    var header = menuToggle.closest('.site-header');
+    var setMenu = function (open) {
+      header.classList.toggle('menu-open', open);
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    header.classList.add('has-menu');
+    menuToggle.addEventListener('click', function () { setMenu(!header.classList.contains('menu-open')); });
+    document.addEventListener('click', function (e) {
+      if (!menuToggle.contains(e.target)) setMenu(false); // also closes after picking a link
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+  }
+
+  // On phones, the items in [data-collapse] lists show a heading and open on tap.
+  if (window.matchMedia) {
+    var phone = window.matchMedia('(max-width: 768px)');
+    var headings = document.querySelectorAll('[data-collapse] h3');
+    var setCollapsible = function () {
+      headings.forEach(function (h) {
+        var item = h.parentNode, btn = h.querySelector('button');
+        if (phone.matches && !btn) {
+          btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'collapse-toggle';
+          btn.setAttribute('aria-expanded', 'false');
+          while (h.firstChild) btn.appendChild(h.firstChild);
+          h.appendChild(btn);
+          item.classList.add('collapsible');
+          btn.addEventListener('click', function () {
+            var open = item.classList.toggle('is-open');
+            btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+            window.dispatchEvent(new Event('resize')); // re-measure the step timeline
+          });
+        } else if (!phone.matches && btn) {
+          while (btn.firstChild) h.appendChild(btn.firstChild);
+          h.removeChild(btn);
+          item.classList.remove('collapsible', 'is-open');
+        }
+      });
+    };
+    setCollapsible();
+    if (phone.addEventListener) phone.addEventListener('change', setCollapsible);
+  }
+
   document.querySelectorAll('[data-lang-dropdown]').forEach(function (dropdown) {
     var langToggle = dropdown.querySelector('[data-lang-toggle]');
     var menu = dropdown.querySelector('[data-lang-menu]');

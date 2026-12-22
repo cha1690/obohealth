@@ -29,9 +29,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=5">
+<link rel="stylesheet" href="/css/style.css?v=6">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "@id": "https://obohealth.in/#clinic", "name": "OBO Health", "url": "https://obohealth.in/", "logo": "https://obohealth.in/images/favicon.svg", "telephone": "+919220660898", "priceRange": "₹₹", "address": {"@type": "PostalAddress", "streetAddress": "3rd Floor, 302, Jangali Maharaj Road, above Levi's Showroom, opposite Sambhaji Park, Deccan Gymkhana", "addressLocality": "Pune", "addressRegion": "Maharashtra", "postalCode": "411004", "addressCountry": "IN"}, "areaServed": {"@type": "City", "name": "Pune"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday"], "opens": "12:00", "closes": "16:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "16:00", "closes": "18:00"}], "medicalSpecialty": "WeightManagement, Endocrinology, Nutrition", "geo": {"@type": "GeoCoordinates", "latitude": 18.5214153, "longitude": 73.8467422}, "image": "https://obohealth.in/images/pune_clinic/reception.webp", "hasMap": "https://www.google.com/maps/search/?api=1&query=OBO+Health+Clinic+JM+Road+Pune"}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to visit the clinic in person, or can I do everything online?", "acceptedAnswer": {"@type": "Answer", "text": "You need at least one in-person visit before any medication is prescribed. This is a core part of how OBO Health works — we don't prescribe based on a video call or a form alone."}}, {"@type": "Question", "name": "Is GLP-1 medication available in India?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. GLP-1 medications are legally available in India as Schedule H drugs, meaning they require a valid prescription from a registered physician after an in-person medical evaluation — which is exactly how OBO Health operates."}}, {"@type": "Question", "name": "Which areas of Pune do you serve?", "acceptedAnswer": {"@type": "Answer", "text": "We welcome patients from anywhere in Pune. Our clinic is on JM Road — see <a href=\"/contact/\">directions</a>."}}, {"@type": "Question", "name": "Is my data kept private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your medical information is handled under applicable Indian data-protection requirements (including the DPDP Act), and testimonial photos or stories are only published with your explicit written consent."}}, {"@type": "Question", "name": "Does the WhatsApp assistant diagnose or prescribe anything?", "acceptedAnswer": {"@type": "Answer", "text": "No. WhatsApp is also our core care channel — reminders, scheduling, coaching and progress check-ins all happen there. It never diagnoses a condition or prescribes medication; only your doctor does that, in person."}}, {"@type": "Question", "name": "Can I cancel or change my plan?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. If you don't lose weight, we'll give you a full refund."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need to visit the clinic in person, or can I do everything online?", "acceptedAnswer": {"@type": "Answer", "text": "You need at least one in-person visit before any medication is prescribed. This is a core part of how OBO Health works — we don't prescribe based on a video call or a form alone."}}, {"@type": "Question", "name": "Is GLP-1 medication available in India?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. GLP-1 medications are legally available in India as Schedule H drugs, so you need a doctor's prescription. At OBO Health, we always examine patients in person."}}, {"@type": "Question", "name": "Which areas of Pune do you serve?", "acceptedAnswer": {"@type": "Answer", "text": "We welcome patients from anywhere in Pune. Our clinic is on JM Road — see <a href=\"/contact/\">directions</a>."}}, {"@type": "Question", "name": "Is my data kept private?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Your medical information is handled under applicable Indian data-protection requirements (including the DPDP Act), and testimonial photos or stories are only published with your explicit written consent."}}, {"@type": "Question", "name": "Does the WhatsApp assistant diagnose or prescribe anything?", "acceptedAnswer": {"@type": "Answer", "text": "No. WhatsApp is also our core care channel — reminders, scheduling, coaching and progress check-ins all happen there. It never diagnoses a condition or prescribes medication; only your doctor does that, in person."}}, {"@type": "Question", "name": "Can I cancel or change my plan?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Talk to us at the clinic or on WhatsApp. We explain the cancellation and refund terms in writing before you pay."}}]}</script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -44,7 +44,8 @@
       <span class="logo-obo">OBO</span>
       <span class="logo-health">HEALTH</span>
     </a>
-    <nav class="quick-menu" aria-label="Quick menu">
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu"><span aria-hidden="true">☰</span> Menu</button>
+    <nav class="quick-menu" id="site-menu" aria-label="Quick menu">
     <a href="#results" title="Results" aria-label="Results"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v14h16"/><path d="M7 9l4 4 3-2 5 5"/></svg><span>Results</span></a>
     <a href="#reviews" title="Reviews" aria-label="Reviews"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l2.4 5 5.4.7-4 3.8 1 5.4-4.8-2.6-4.8 2.6 1-5.4-4-3.8 5.4-.7z"/></svg><span>Reviews</span></a>
     <a href="#team" title="Team" aria-label="Team"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a5 5 0 015 5"/></svg><span>Team</span></a>
@@ -77,11 +78,18 @@
       <div class="hero-content">
         <p class="hero-brandline">Lose weight. Gain life.</p>
         <h1>Doctor-led medical weight loss in Pune</h1>
-        <p class="hero-sub">Personalised care for obesity and metabolic health — GLP-1 medication when appropriate, in-person consultation always first.</p>
+        <ul class="trust-row">
+          <li>MD doctor, 17 years’ experience</li>
+          <li>Examined in person</li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=OBO+Health+Clinic+JM+Road+Pune" target="_blank" rel="noopener">★ Our Google reviews ↗</a></li>
+        </ul>
+        <p class="conditions"><a href="/weight-loss-clinic-pune/">Obesity</a> <span aria-hidden="true">•</span> <span>Diabetes</span> <span aria-hidden="true">•</span> <a href="/pcos-treatment-pune/">PCOS</a> <span aria-hidden="true">•</span> <a href="/high-blood-pressure-treatment-pune/">High blood pressure</a> <span aria-hidden="true">•</span> <span>Fatty liver</span> <span aria-hidden="true">•</span> <span>Thyroid</span></p>
+        <p class="hero-sub">Personalised care for obesity and metabolic health — medical treatment when appropriate, in-person consultation always first.</p>
         <p class="hero-locality"><span class="locality-tag">📍 JM Road, Pune</span></p>
         <p class="free-offer"><b>First consultation free</b> · Body scan and doctor consultation</p>
         <div class="hero-ctas">
-          <a href="https://wa.me/919220660898?text=Hi%20OBO%20Health%2C%20I%27d%20like%20to%20book%20my%20first%20consultation." target="_blank" rel="noopener" class="btn btn-accent">Book your free first consultation</a>
+          <a href="https://wa.me/919220660898?text=Hi%20OBO%20Health%2C%20I%27d%20like%20to%20book%20my%20free%20first%20consultation.%20My%20preferred%20day%20is%3A%20" target="_blank" rel="noopener" class="btn btn-accent">Book your free first consultation</a>
+          <p class="next-clinic" data-next-clinic hidden></p>
         </div>
         <div class="hero-benefits">
           <div class="hero-benefit">
@@ -94,7 +102,7 @@
           </div>
           <div class="hero-benefit">
             <span class="icon icon-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="9" width="20" height="6" rx="3"/><line x1="12" y1="9" x2="12" y2="15"/></svg></span>
-            <span>GLP-1 medicine, doctor-supervised</span>
+            <span>Doctor-supervised treatment</span>
           </div>
         </div>
       </div>
@@ -276,55 +284,55 @@
         </div>
       </div>
       <div class="callout-box">
-        <p><strong>In India, GLP-1 is a Schedule H medicine.</strong> By law it needs an in-person exam and a doctor's prescription. That protects your health.</p>
+        <p><strong>In India, GLP-1 is a Schedule H medicine.</strong> These are prescription medicines. At OBO Health, a doctor always examines you in person first. That protects your health.</p>
       </div>
     </div>
   </section>
 
   <section class="section icon-grid-band">
     <div class="container">
-      <h2 class="section-title text-center">Up to 20%+ weight loss is now possible</h2>
-      <p class="section-sub">A new era of medical weight management — here's what improves along the way.</p>
-      <div class="icon-grid">
+      <h2 class="section-title text-center">What can improve as you lose weight</h2>
+      <p class="section-sub">A new era of medical weight management — here's what may improve along the way.</p>
+      <div class="icon-grid" data-collapse>
         <div class="icon-card">
           <span class="icon icon-coral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c4 5 7 9 7 13a7 7 0 11-14 0c0-4 3-8 7-13z"/></svg></span>
           <h3>Diabetes &amp; prediabetes</h3>
-          <p>Sugar comes down. Prediabetes can reverse.</p>
+          <p>Blood sugar may come down. Prediabetes may reverse.</p>
         </div>
         <div class="icon-card">
           <span class="icon icon-pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M12 15v7M9 19h6"/></svg></span>
           <h3>PCOD / PCOS</h3>
-          <p>Periods become regular. Fertility improves.</p>
+          <p>Periods may become more regular. Fertility may improve.</p>
         </div>
         <div class="icon-card">
           <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.35-9.5-9A5.5 5.5 0 0112 5.5 5.5 5.5 0 0121.5 11c-2.5 4.65-9.5 9-9.5 9z"/><path d="M6 12h3l1.5-3 2 6L14 12h4"/></svg></span>
           <h3>Blood pressure &amp; heart</h3>
-          <p>BP drops. Less strain on the heart.</p>
+          <p>Blood pressure may come down. Strain on the heart may reduce.</p>
         </div>
         <div class="icon-card">
           <span class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12c0-4 3-7 8-7 5 0 8 2 8 6 0 5-4 8-9 8-4 0-7-2-7-4 0-1 .5-2 2-2 1 0 1.5.5 2 1"/></svg></span>
           <h3>Fatty liver</h3>
-          <p>Fat on the liver reduces.</p>
+          <p>Fat on the liver may reduce.</p>
         </div>
         <div class="icon-card">
           <span class="icon icon-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6a2.5 2.5 0 113 3l6 6a2.5 2.5 0 11-3 3l-6-6a2.5 2.5 0 010-6z"/></svg></span>
           <h3>Knees &amp; back</h3>
-          <p>Less pain. Stairs get easier.</p>
+          <p>Pain may reduce. Stairs may get easier.</p>
         </div>
         <div class="icon-card">
           <span class="icon icon-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.5A8.5 8.5 0 1111.5 3a7 7 0 009.5 9.5z"/></svg></span>
           <h3>Sleep &amp; snoring</h3>
-          <p>Deeper sleep. Snoring reduces.</p>
+          <p>Sleep may get deeper. Snoring may reduce.</p>
         </div>
         <div class="icon-card">
           <span class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span>
           <h3>Energy &amp; mood</h3>
-          <p>Less tired through the day.</p>
+          <p>You may feel less tired through the day.</p>
         </div>
         <div class="icon-card">
           <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
           <h3>Thyroid &amp; hormones</h3>
-          <p>Easier to control with treatment.</p>
+          <p>May become easier to control with treatment.</p>
         </div>
       </div>
       <p class="disclaimer">Outcomes vary by patient, diagnosis, medication, dose and adherence. Your doctor will explain the likely benefits and risks for you.</p>
@@ -335,7 +343,7 @@
     <div class="container-narrow">
       <h2 class="section-title text-center">What to expect</h2>
       <p class="section-sub">No app, no video call, no guessing. Here's exactly what happens when you start at OBO Health.</p>
-      <ol class="step-list" data-step-scroll style="margin-top:28px;">
+      <ol class="step-list" data-collapse data-step-scroll style="margin-top:28px;">
         <li>
           <h3>Visit 1 — In-person exam &amp; full diagnostics</h3>
           <p>You come into the JM Road clinic and are examined by your doctor in person — never over a video call. We run a comprehensive blood panel (96 parameters) to understand your metabolic health, not just your weight.</p>
@@ -371,7 +379,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">Is GLP-1 medication available in India?<span class="chevron">▾</span></button>
-          <div class="faq-answer"><div class="faq-answer-inner">Yes. GLP-1 medications are legally available in India as Schedule H drugs, meaning they require a valid prescription from a registered physician after an in-person medical evaluation — which is exactly how OBO Health operates.</div></div>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes. GLP-1 medications are legally available in India as Schedule H drugs, so you need a doctor's prescription. At OBO Health, we always examine patients in person.</div></div>
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">Which areas of Pune do you serve?<span class="chevron">▾</span></button>
@@ -387,7 +395,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-question" aria-expanded="false">Can I cancel or change my plan?<span class="chevron">▾</span></button>
-          <div class="faq-answer"><div class="faq-answer-inner">Yes. If you don't lose weight, we'll give you a full refund.</div></div>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes. Talk to us at the clinic or on WhatsApp. We explain the cancellation and refund terms in writing before you pay.</div></div>
         </div>
       </div>
     </div>
@@ -446,9 +454,10 @@
 
 <div class="sticky-cta">
   <a href="tel:+919220660898" class="sticky-call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.57 1 1 0 01-.25 1.01l-2.2 2.21z"/></svg>Call Now</a>
-  <a href="https://wa.me/919220660898?text=Hi%20OBO%20Health%2C%20I%27d%20like%20to%20book%20my%20first%20consultation." target="_blank" rel="noopener" class="sticky-wa" aria-label="WhatsApp Us"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+  <a href="https://wa.me/919220660898?text=Hi%20OBO%20Health%2C%20I%27d%20like%20to%20book%20my%20free%20first%20consultation.%20My%20preferred%20day%20is%3A%20" target="_blank" rel="noopener" class="sticky-wa" aria-label="WhatsApp Us"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
 </div>
 
-<script src="/js/main.js?v=2"></script>
+<script src="/js/clinic-hours.js?v=1"></script>
+<script src="/js/main.js?v=3"></script>
 </body>
 </html>

@@ -1235,3 +1235,74 @@ section[id] { scroll-margin-top: 80px; }
 }
 
 .free-offer { display: inline-block; margin: 0 0 14px; padding: 8px 14px; border-radius: 12px; background: #fff3c4; color: #1d2b36; font-size: 0.95rem; line-height: 1.4; }
+
+/* Hero trust row, conditions and next clinic day */
+.trust-row { display: flex; flex-wrap: wrap; gap: 4px 16px; list-style: none; margin: 0 0 8px; padding: 0; color: #fff; font-weight: 600; font-size: 0.95rem; }
+.trust-row li:not(:last-child)::before { content: "✓ "; color: var(--sky-pale); }
+.trust-row a { color: #fff; text-underline-offset: 3px; }
+.hero .conditions { margin: 0 0 12px; font-size: 0.95rem; color: rgba(255, 255, 255, 0.88); line-height: 1.8; }
+.hero .conditions a { color: #fff; text-underline-offset: 3px; }
+.hero-ctas { align-items: center; }
+.hero .next-clinic { margin: 0; color: #fff; font-size: 0.9rem; line-height: 1.35; }
+.next-clinic b, .next-clinic span { display: block; }
+.next-clinic span { color: rgba(255, 255, 255, 0.75); }
+@media (min-width: 861px) { .hero-content { max-width: 640px; } }
+
+/* Menu button replaces the header links below 900px */
+.menu-toggle { display: none; }
+@media (max-width: 899px) {
+  .has-menu .menu-toggle { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-left: auto; padding: 0 16px; border: 1.5px solid var(--border); border-radius: 999px; background: var(--card); color: var(--navy); font: 600 1rem var(--font-body); cursor: pointer; }
+  .has-menu .quick-menu { display: none; }
+  .has-menu.menu-open .quick-menu { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; margin: 0; padding: 8px 16px 12px; background: var(--bg); border-bottom: 1px solid var(--border); box-shadow: 0 12px 24px rgba(11, 74, 99, 0.14); max-height: calc(100vh - 80px); overflow-y: auto; }
+  .has-menu .quick-menu a { flex: 0 0 auto; justify-content: flex-start; gap: 12px; height: auto; min-height: 48px; padding: 0 14px; border-radius: 10px; font-size: 1rem; }
+  .has-menu .quick-menu svg { display: block; }
+  .has-menu .quick-menu span { display: inline; }
+  .lang-dropdown-toggle { min-height: 44px; }
+  .lang-dropdown-menu a { min-height: 44px; display: flex; align-items: center; }
+}
+
+/* Phones: tap-to-open lists, two clinic photos, 16px text */
+@media (max-width: 768px) {
+  .collapse-toggle { display: flex; width: 100%; min-height: 44px; align-items: center; justify-content: space-between; gap: 12px; padding: 0; border: 0; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+  .collapse-toggle::after { content: "+"; flex-shrink: 0; font-size: 1.4rem; font-weight: 400; color: var(--sky-dark); }
+  .is-open > h3 .collapse-toggle::after { content: "–"; }
+  .collapsible > p { display: none; }
+  .collapsible.is-open > p { display: block; }
+
+  .icon-grid[data-collapse] { gap: 8px; }
+  .icon-grid[data-collapse] .icon-card { display: grid; grid-template-columns: 40px 1fr; column-gap: 12px; align-items: center; padding: 8px 14px; transform: none; }
+  .icon-grid[data-collapse] .icon-card .icon { width: 40px; height: 40px; margin: 0; animation: none; }
+  .icon-grid[data-collapse] .icon-card .icon svg { width: 22px; height: 22px; }
+  .icon-grid[data-collapse] .icon-card h3 { margin: 0; }
+  .icon-grid[data-collapse] .icon-card p { grid-column: 2; padding-bottom: 6px; }
+
+  .step-list li.collapsible { padding-bottom: 12px; }
+  .step-list li.collapsible h3 { font-size: 1.05rem; margin: 0; }
+
+  .clinic-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; overflow: visible; }
+  .clinic-grid figure:nth-child(n+3) { display: none; }
+
+  .hero { min-height: 0; }
+  .hero-content { padding: 20px 20px 32px; }
+  .hero h1 { font-size: 1.75rem; margin-bottom: 10px; }
+  .hero-sub { font-size: 1rem; line-height: 1.5; }
+  .hero-locality { margin-bottom: 10px; }
+  .hero .free-offer { margin-bottom: 10px; }
+  .hero .next-clinic { flex-basis: 100%; }
+  .hero-benefits { flex-direction: column; gap: 10px; margin-top: 20px; padding-top: 16px; }
+  .hero-benefit { flex: none; flex-direction: row; align-items: center; }
+  .hero-benefit .icon { width: 36px; height: 36px; }
+  .hero-benefit .icon svg { width: 20px; height: 20px; }
+
+  body, p, li, label, input, figcaption, blockquote,
+  .btn, .btn-sm, .eyebrow, .locality-tag, .breadcrumb, .lang-dropdown-toggle, .lang-dropdown-menu a,
+  .hero-brandline, .hero-benefit span:last-child, .free-offer, .trust-row, .hero .conditions, .hero .next-clinic,
+  .testimonial-stat-label, .testimonial-quote, .testimonial-name, .testimonial-loc, .testimonial-facts, .testimonial-avatar,
+  .doctor-cred, .cred-list .cred, .team-card-back .team-bio, .flip-hint, .icon-card p, .icon-card h3,
+  .check-list li, .cross-list li, .callout-box p, .compare-card h3, .disclaimer, .google-reviews p,
+  .google-review figcaption, .clinic-grid figcaption, .faq-question, .faq-answer-inner, .sticky-cta a,
+  .contact-card p, .callback-form-title, .callback-form-field label, .callback-form-field input,
+  .callback-form-hint, .callback-form-error, .map-embed-link,
+  .compare-card .check-list li, .footer-links a,
+  .footer-tag, .footer-meta, .footer-bottom, .footer-disclaimer, .site-footer h4, .site-footer a { font-size: 1rem; }
+}

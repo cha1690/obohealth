@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/style.css?v=5">
+<link rel="stylesheet" href="/css/style.css?v=6">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MedicalClinic", "@id": "https://obohealth.in/#clinic", "name": "OBO Health", "url": "https://obohealth.in/", "logo": "https://obohealth.in/images/favicon.svg", "telephone": "+919220660898", "priceRange": "₹₹", "address": {"@type": "PostalAddress", "streetAddress": "3rd Floor, 302, Jangali Maharaj Road, above Levi's Showroom, opposite Sambhaji Park, Deccan Gymkhana", "addressLocality": "Pune", "addressRegion": "Maharashtra", "postalCode": "411004", "addressCountry": "IN"}, "areaServed": {"@type": "City", "name": "Pune"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday"], "opens": "12:00", "closes": "16:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "16:00", "closes": "18:00"}], "medicalSpecialty": "WeightManagement, Endocrinology, Nutrition", "geo": {"@type": "GeoCoordinates", "latitude": 18.5214153, "longitude": 73.8467422}, "image": "https://obohealth.in/images/pune_clinic/reception.webp", "hasMap": "https://www.google.com/maps/search/?api=1&query=OBO+Health+Clinic+JM+Road+Pune"}</script>
 </head>
 <body>
@@ -43,7 +43,8 @@
       <span class="logo-obo">OBO</span>
       <span class="logo-health">HEALTH</span>
     </a>
-    <nav class="quick-menu" aria-label="त्वरित मेनू">
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu"><span aria-hidden="true">☰</span> मेनू</button>
+    <nav class="quick-menu" id="site-menu" aria-label="त्वरित मेनू">
     <a href="#results" title="परिणाम" aria-label="परिणाम"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v14h16"/><path d="M7 9l4 4 3-2 5 5"/></svg><span>परिणाम</span></a>
     <a href="#reviews" title="रिव्यू" aria-label="रिव्यू"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l2.4 5 5.4.7-4 3.8 1 5.4-4.8-2.6-4.8 2.6 1-5.4-4-3.8 5.4-.7z"/></svg><span>रिव्यू</span></a>
     <a href="#team" title="टीम" aria-label="टीम"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a5 5 0 015 5"/></svg><span>टीम</span></a>
@@ -76,11 +77,18 @@
     <div class="hero-content">
       <p class="hero-brandline">वज़न घटाएं। जिंदगी बढ़ाएं।</p>
       <h1>पुणे में डॉक्टर-नेतृत्व वाला मेडिकल वज़न घटाने का उपचार</h1>
-      <p class="hero-sub">मोटापे और मेटाबॉलिक सेहत के लिए व्यक्तिगत इलाज — ज़रूरत पड़ने पर GLP-1 दवा, हमेशा पहले व्यक्तिगत जांच।</p>
+        <ul class="trust-row">
+          <li>MD डॉक्टर, 17 साल का अनुभव</li>
+          <li>आमने-सामने जांच</li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=OBO+Health+Clinic+JM+Road+Pune" target="_blank" rel="noopener">★ हमारे Google रिव्यू ↗</a></li>
+        </ul>
+        <p class="conditions"><a href="/weight-loss-clinic-pune/">मोटापा</a> <span aria-hidden="true">•</span> <span>डायबिटीज़</span> <span aria-hidden="true">•</span> <a href="/pcos-treatment-pune/">PCOS</a> <span aria-hidden="true">•</span> <a href="/high-blood-pressure-treatment-pune/">हाई ब्लड प्रेशर</a> <span aria-hidden="true">•</span> <span>फैटी लिवर</span> <span aria-hidden="true">•</span> <span>थायरॉइड</span></p>
+      <p class="hero-sub">मोटापे और मेटाबॉलिक सेहत के लिए व्यक्तिगत इलाज — ज़रूरत पड़ने पर मेडिकल इलाज, हमेशा पहले व्यक्तिगत जांच।</p>
       <p class="hero-locality"><span class="locality-tag">📍 जेएम रोड, पुणे</span></p>
       <p class="free-offer"><b>पहली कंसल्टेशन मुफ़्त</b> · बॉडी स्कैन और डॉक्टर से सलाह</p>
         <div class="hero-ctas">
-        <a href="https://wa.me/919220660898?text=Hi%20OBO%20Health%2C%20I%27d%20like%20to%20book%20my%20first%20consultation." target="_blank" rel="noopener" class="btn btn-accent">अपनी मुफ़्त पहली कंसल्टेशन बुक करें</a>
+        <a href="https://wa.me/919220660898?text=Hi%20OBO%20Health%2C%20I%27d%20like%20to%20book%20my%20free%20first%20consultation.%20My%20preferred%20day%20is%3A%20" target="_blank" rel="noopener" class="btn btn-accent">अपनी मुफ़्त पहली कंसल्टेशन बुक करें</a>
+          <p class="next-clinic" data-next-clinic hidden></p>
       </div>
       <div class="hero-benefits">
         <div class="hero-benefit">
@@ -93,7 +101,7 @@
         </div>
         <div class="hero-benefit">
           <span class="icon icon-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="9" width="20" height="6" rx="3"/><line x1="12" y1="9" x2="12" y2="15"/></svg></span>
-          <span>GLP-1 दवा, डॉक्टर की निगरानी में</span>
+          <span>डॉक्टर की निगरानी में इलाज</span>
         </div>
       </div>
     </div>
@@ -275,55 +283,55 @@
       </div>
     </div>
     <div class="callout-box">
-      <p><strong>भारत में, GLP-1 एक शेड्यूल H दवा है।</strong> कानून के अनुसार इसके लिए व्यक्तिगत जांच और डॉक्टर का प्रिस्क्रिप्शन ज़रूरी है। यह आपकी सेहत की रक्षा करता है।</p>
+      <p><strong>भारत में, GLP-1 एक शेड्यूल H दवा है।</strong> ये प्रिस्क्रिप्शन वाली दवाएं हैं। OBO Health में डॉक्टर हमेशा पहले आपकी आमने-सामने जांच करते हैं। यह आपकी सेहत की रक्षा करता है।</p>
     </div>
   </div>
 </section>
 
 <section class="section icon-grid-band">
   <div class="container">
-    <h2 class="section-title text-center">20% से अधिक वज़न घटाना अब संभव है</h2>
-    <p class="section-sub">मेडिकल वेट मैनेजमेंट का नया दौर — और इस दौरान क्या-क्या बेहतर होता है, देखिए।</p>
-    <div class="icon-grid">
+    <h2 class="section-title text-center">वज़न घटने पर क्या-क्या बेहतर हो सकता है</h2>
+    <p class="section-sub">मेडिकल वेट मैनेजमेंट का नया दौर — और इस दौरान क्या-क्या बेहतर हो सकता है, देखिए।</p>
+    <div class="icon-grid" data-collapse>
       <div class="icon-card">
         <span class="icon icon-coral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c4 5 7 9 7 13a7 7 0 11-14 0c0-4 3-8 7-13z"/></svg></span>
         <h3>डायबिटीज़ व प्रीडायबिटीज़</h3>
-        <p>शुगर कम होती है। प्रीडायबिटीज़ उलट सकती है।</p>
+        <p>शुगर कम हो सकती है। प्रीडायबिटीज़ उलट सकती है।</p>
       </div>
       <div class="icon-card">
         <span class="icon icon-pink"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M12 15v7M9 19h6"/></svg></span>
         <h3>PCOD / PCOS</h3>
-        <p>पीरियड्स नियमित होते हैं। प्रजनन क्षमता बेहतर होती है।</p>
+        <p>पीरियड्स नियमित हो सकते हैं। प्रजनन क्षमता बेहतर हो सकती है।</p>
       </div>
       <div class="icon-card">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.35-9.5-9A5.5 5.5 0 0112 5.5 5.5 5.5 0 0121.5 11c-2.5 4.65-9.5 9-9.5 9z"/><path d="M6 12h3l1.5-3 2 6L14 12h4"/></svg></span>
         <h3>ब्लड प्रेशर व दिल</h3>
-        <p>बीपी कम होता है। दिल पर दबाव कम होता है।</p>
+        <p>बीपी कम हो सकता है। दिल पर दबाव घट सकता है।</p>
       </div>
       <div class="icon-card">
         <span class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12c0-4 3-7 8-7 5 0 8 2 8 6 0 5-4 8-9 8-4 0-7-2-7-4 0-1 .5-2 2-2 1 0 1.5.5 2 1"/></svg></span>
         <h3>फैटी लिवर</h3>
-        <p>लिवर पर जमी चर्बी कम होती है।</p>
+        <p>लिवर पर जमी चर्बी कम हो सकती है।</p>
       </div>
       <div class="icon-card">
         <span class="icon icon-green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6a2.5 2.5 0 113 3l6 6a2.5 2.5 0 11-3 3l-6-6a2.5 2.5 0 010-6z"/></svg></span>
         <h3>घुटने व पीठ</h3>
-        <p>दर्द कम होता है। सीढ़ियां चढ़ना आसान होता है।</p>
+        <p>दर्द कम हो सकता है। सीढ़ियां चढ़ना आसान हो सकता है।</p>
       </div>
       <div class="icon-card">
         <span class="icon icon-purple"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.5A8.5 8.5 0 1111.5 3a7 7 0 009.5 9.5z"/></svg></span>
         <h3>नींद व खर्राटे</h3>
-        <p>गहरी नींद आती है। खर्राटे कम होते हैं।</p>
+        <p>नींद गहरी हो सकती है। खर्राटे कम हो सकते हैं।</p>
       </div>
       <div class="icon-card">
         <span class="icon icon-amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span>
         <h3>ऊर्जा व मूड</h3>
-        <p>दिनभर कम थकान महसूस होती है।</p>
+        <p>दिनभर थकान कम महसूस हो सकती है।</p>
       </div>
       <div class="icon-card">
         <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
         <h3>थायरॉइड व हार्मोन</h3>
-        <p>इलाज से नियंत्रण आसान होता है।</p>
+        <p>इलाज से नियंत्रण आसान हो सकता है।</p>
       </div>
     </div>
     <p class="disclaimer">नतीजे मरीज़, निदान, दवा, खुराक और नियमितता के अनुसार अलग-अलग हो सकते हैं। आपके डॉक्टर आपके लिए संभावित फ़ायदे और जोखिम समझाएंगे।</p>
@@ -334,7 +342,7 @@
   <div class="container-narrow">
     <h2 class="section-title text-center">क्या उम्मीद करें</h2>
     <p class="section-sub">कोई ऐप नहीं, कोई वीडियो कॉल नहीं, कोई अंदाज़ा नहीं। यहां बताया गया है कि OBO Health में शुरुआत करने पर वास्तव में क्या होता है।</p>
-    <ol class="step-list" data-step-scroll style="margin-top:28px;">
+    <ol class="step-list" data-collapse data-step-scroll style="margin-top:28px;">
       <li>
         <h3>विज़िट 1 — व्यक्तिगत जांच व पूरी डायग्नोस्टिक्स</h3>
         <p>आप जेएम रोड क्लिनिक आते हैं और आपके डॉक्टर द्वारा व्यक्तिगत रूप से जांचे जाते हैं — कभी भी वीडियो कॉल पर नहीं। हम आपकी मेटाबॉलिक सेहत समझने के लिए पूरा ब्लड पैनल (96 पैरामीटर) करते हैं, सिर्फ वज़न नहीं।</p>
@@ -370,7 +378,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question" aria-expanded="false">क्या GLP-1 दवा भारत में उपलब्ध है?<span class="chevron">▾</span></button>
-        <div class="faq-answer"><div class="faq-answer-inner">हां। GLP-1 दवाएं भारत में शेड्यूल H श्रेणी की दवाओं के रूप में कानूनी तौर पर उपलब्ध हैं, यानी इन्हें पंजीकृत चिकित्सक द्वारा व्यक्तिगत जांच के बाद ही प्रिस्क्राइब किया जा सकता है — जो OBO Health बिल्कुल इसी तरह करता है।</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">हां। GLP-1 दवाएं भारत में शेड्यूल H श्रेणी की दवाओं के रूप में कानूनी तौर पर उपलब्ध हैं, यानी इनके लिए डॉक्टर का प्रिस्क्रिप्शन ज़रूरी है। OBO Health में हम हमेशा मरीज़ों की आमने-सामने जांच करते हैं।</div></div>
       </div>
       <div class="faq-item">
         <button class="faq-question" aria-expanded="false">आप पुणे के किन क्षेत्रों में सेवा देते हैं?<span class="chevron">▾</span></button>
@@ -386,7 +394,7 @@
       </div>
       <div class="faq-item">
         <button class="faq-question" aria-expanded="false">क्या मैं अपना प्लान कैंसिल या बदल सकता/सकती हूं?<span class="chevron">▾</span></button>
-        <div class="faq-answer"><div class="faq-answer-inner">हां। अगर आपका वज़न नहीं घटता, तो हम आपको पूरा रिफंड देंगे।</div></div>
+        <div class="faq-answer"><div class="faq-answer-inner">हां। क्लिनिक में या व्हाट्सएप पर हमसे बात करें। कैंसिलेशन और रिफंड की शर्तें हम आपको भुगतान से पहले लिखित में समझाते हैं।</div></div>
       </div>
     </div>
   </div>
@@ -438,9 +446,10 @@
 
 <div class="sticky-cta">
   <a href="tel:+919220660898" class="sticky-call"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.57 1 1 0 01-.25 1.01l-2.2 2.21z"/></svg>अभी कॉल करें</a>
-  <a href="https://wa.me/919220660898?text=Hi%20OBO%20Health%2C%20I%27d%20like%20to%20book%20my%20first%20consultation." target="_blank" rel="noopener" class="sticky-wa" aria-label="व्हाट्सएप करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+  <a href="https://wa.me/919220660898?text=Hi%20OBO%20Health%2C%20I%27d%20like%20to%20book%20my%20free%20first%20consultation.%20My%20preferred%20day%20is%3A%20" target="_blank" rel="noopener" class="sticky-wa" aria-label="व्हाट्सएप करें"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
 </div>
 
-<script src="/js/main.js?v=2"></script>
+<script src="/js/clinic-hours.js?v=1"></script>
+<script src="/js/main.js?v=3"></script>
 </body>
 </html>
