@@ -1285,14 +1285,7 @@ section[id] { scroll-margin-top: 80px; }
   .hero { min-height: 0; }
   .hero-content { padding: 20px 20px 32px; }
   .hero h1 { font-size: 1.75rem; margin-bottom: 10px; }
-  .hero-sub { font-size: 1rem; line-height: 1.5; }
-  .hero-locality { margin-bottom: 10px; }
-  .hero .free-offer { margin-bottom: 10px; }
   .hero .next-clinic { flex-basis: 100%; }
-  .hero-benefits { flex-direction: column; gap: 10px; margin-top: 20px; padding-top: 16px; }
-  .hero-benefit { flex: none; flex-direction: row; align-items: center; }
-  .hero-benefit .icon { width: 36px; height: 36px; }
-  .hero-benefit .icon svg { width: 20px; height: 20px; }
 
   body, p, li, label, input, figcaption, blockquote,
   .btn, .btn-sm, .eyebrow, .locality-tag, .breadcrumb, .lang-dropdown-toggle, .lang-dropdown-menu a,
@@ -1306,3 +1299,9 @@ section[id] { scroll-margin-top: 80px; }
   .compare-card .check-list li, .footer-links a,
   .footer-tag, .footer-meta, .footer-bottom, .footer-disclaimer, .site-footer h4, .site-footer a { font-size: 1rem; }
 }
+
+/* Uncluttered hero: headline, proof, conditions, one button */
+.hero h1 { margin-bottom: 20px; }
+.hero .trust-row { margin-bottom: 10px; }
+.hero .conditions { margin-bottom: 28px; color: rgba(255, 255, 255, 0.75); }
+.hero .offer-note { flex-basis: 100%; margin: 0; color: rgba(255, 255, 255, 0.88); font-size: 1rem; }
