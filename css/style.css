@@ -1236,15 +1236,12 @@ section[id] { scroll-margin-top: 80px; }
 
 .free-offer { display: inline-block; margin: 0 0 14px; padding: 8px 14px; border-radius: 12px; background: #fff3c4; color: #1d2b36; font-size: 0.95rem; line-height: 1.4; }
 
-/* Hero trust row, conditions and next clinic day */
+/* Hero trust row, conditions and clinic hours */
 .trust-row { display: flex; flex-wrap: wrap; gap: 4px 16px; list-style: none; margin: 0 0 8px; padding: 0; color: #fff; font-weight: 600; font-size: 0.95rem; }
 .trust-row li:not(:last-child)::before { content: "✓ "; color: var(--sky-pale); }
 .trust-row a { color: #fff; text-underline-offset: 3px; }
 .hero .conditions { margin: 0 0 12px; font-size: 0.95rem; color: rgba(255, 255, 255, 0.88); line-height: 1.8; }
 .hero-ctas { align-items: center; }
-.hero .next-clinic { margin: 0; color: #fff; font-size: 0.9rem; line-height: 1.35; }
-.next-clinic b, .next-clinic span { display: block; }
-.next-clinic span { color: rgba(255, 255, 255, 0.75); }
 @media (min-width: 861px) { .hero-content { max-width: 640px; } }
 
 /* Menu button replaces the header links below 900px */
@@ -1284,11 +1281,10 @@ section[id] { scroll-margin-top: 80px; }
   .hero { min-height: 0; }
   .hero-content { padding: 20px 20px 32px; }
   .hero h1 { font-size: 1.75rem; margin-bottom: 10px; }
-  .hero .next-clinic { flex-basis: 100%; }
 
   body, p, li, label, input, figcaption, blockquote,
   .btn, .btn-sm, .eyebrow, .locality-tag, .breadcrumb, .lang-dropdown-toggle, .lang-dropdown-menu a,
-  .hero-brandline, .hero-benefit span:last-child, .free-offer, .trust-row, .hero .conditions, .hero .next-clinic,
+  .hero-brandline, .hero-benefit span:last-child, .free-offer, .trust-row, .hero .conditions, .hero .clinic-hours,
   .testimonial-stat-label, .testimonial-quote, .testimonial-name, .testimonial-loc, .testimonial-facts, .testimonial-avatar,
   .doctor-cred, .cred-list .cred, .team-card-back .team-bio, .flip-hint, .icon-card p, .icon-card h3,
   .check-list li, .cross-list li, .callout-box p, .compare-card h3, .disclaimer, .google-reviews p,
@@ -1303,4 +1299,4 @@ section[id] { scroll-margin-top: 80px; }
 .hero h1 { margin-bottom: 20px; }
 .hero .trust-row { margin-bottom: 10px; }
 .hero .conditions { margin-bottom: 28px; color: rgba(255, 255, 255, 0.75); }
-.hero .offer-note { flex-basis: 100%; margin: 0; color: rgba(255, 255, 255, 0.88); font-size: 1rem; }
+.hero .clinic-hours { flex-basis: 100%; margin: 0; color: rgba(255, 255, 255, 0.88); font-size: 1rem; }
